@@ -489,6 +489,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hollowmere
   theme: {fileID: 11400000, guid: 4e38b410069fa824badb63ef3f58f5ca, type: 2}
+  isometric: 1
+  showcaseStart: 0
 --- !u!4 &1569996218
 Transform:
   m_ObjectHideFlags: 0
