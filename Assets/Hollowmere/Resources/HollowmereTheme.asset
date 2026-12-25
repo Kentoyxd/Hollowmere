@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c5590da5bebacb4db1f3c764f4404e0, type: 3}
+  m_Name: HollowmereTheme
+  m_EditorClassIdentifier: Assembly-CSharp::HollowmereTheme
+  teamColors:
+  - {r: 0.17, g: 0.39, b: 0.82, a: 1}
+  - {r: 0.8, g: 0.18, b: 0.16, a: 1}
+  ghostValidMat: {fileID: 2100000, guid: 59da8d44975a6e94e9cfc1b6f5ecdbb8, type: 2}
+  ghostInvalidMat: {fileID: 2100000, guid: 65f0be89735f2de458a58b15a790d29b, type: 2}
+  peasantPrefab: {fileID: 1236888698972375754, guid: 62d05341456c8054288685500c2b1be2, type: 3}
+  footmanPrefab: {fileID: 8735558548104352847, guid: ff8fb86bb62c6f547b423b77f7ab2a12, type: 3}
+  riflemanPrefab: {fileID: 6037167995068381162, guid: 63e95e1507f5baf44bcf503d4c3df141, type: 3}
+  sorceressPrefab: {fileID: 8913933100878679978, guid: c639c7e5b0b35c74a9eb66b03225bf8e, type: 3}
+  priestPrefab: {fileID: 2623932950447095873, guid: ba6db73c299891e4ea03f9b0c7dea8a7, type: 3}
+  mortarPrefab: {fileID: 3361946914516087670, guid: 1886f1dd3b4df3343b946da25147eb43, type: 3}
+  gryphonPrefab: {fileID: 5236014726542563266, guid: c8d81c0e4a046c147b9b63bd1eaf77a2, type: 3}
+  dragonhawkPrefab: {fileID: 2944772155568967413, guid: a5195ec5558390845bb188bdf9eba644, type: 3}
+  heroPrefab: {fileID: 9008414696242469184, guid: a38fd799af1b4a148b3770404f4da173, type: 3}
+  townhallPrefab: {fileID: 7226046047040694535, guid: 7a521029c26d187479d3b928e3c4c86f, type: 3}
+  barracksPrefab: {fileID: 484868263965678206, guid: f2e02b60bcf823b488dfff90c6e57541, type: 3}
+  aviaryPrefab: {fileID: 5798905115704015814, guid: 28403e8e7d3018b4385d49ef7d26fd0b, type: 3}
+  goldPrefab: {fileID: 1071255785025211740, guid: 425ec18f079a9c148a98c84908d61536, type: 3}
+  treePrefab: {fileID: 255290609092648065, guid: e9188a4d26e77ab49b7edc281a28ba1b, type: 3}
+  bulletPrefab: {fileID: 408449710686346484, guid: 00b31b26fadc55d4e907c89fa95ed3c3, type: 3}
+  orbPrefab: {fileID: 3670548813207024525, guid: 7ce64e8d2da71fd49bb0b16492b74a25, type: 3}
+  shellPrefab: {fileID: 1452937862739196306, guid: 265f4b8a6fad7334cbb493816bbf31fc, type: 3}
+  hammerPrefab: {fileID: 4321952910563383666, guid: 71c8fc281d36e334c8553c0e96189935, type: 3}
+  firePrefab: {fileID: 5585051355765835160, guid: 2800f7544f6e4bb42adbdcc5335239b0, type: 3}
+  ringFxPrefab: {fileID: 8501599558231973899, guid: 5e0fb193292a0b7479264535c9193ab4, type: 3}
+  beamFxPrefab: {fileID: 7966021344072219215, guid: 30098de34dd693e49a1b2eeb1abf1b76, type: 3}
